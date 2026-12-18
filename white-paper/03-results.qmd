@@ -1,0 +1,219 @@
+
+# Results
+
+```{r}
+#| label: setup
+#| include: false
+
+library(tidyverse)
+library(v2v)
+
+beyonce <- read_csv(
+  "data/beyonce_final_coded.csv",
+  show_col_types = FALSE
+)
+
+beyonce <- beyonce %>%
+  mutate(
+    parasocial_present = if_else(
+      parasocial_expression > 0, "Yes", "No"
+    ),
+    stance = factor(
+      stance_toward_beyonce,
+      levels = c(1, 2, 3),
+      labels = c("Negative", "Neutral/Mixed", "Positive")
+    )
+  )
+
+n <- nrow(beyonce)
+
+count_values <- function(x, codes) {
+  as.integer(table(factor(x, levels = codes)))
+}
+
+pct <- function(x, total = n) {
+  sprintf("%.1f", 100 * x / total)
+}
+
+para_counts <- count_values(
+  beyonce$parasocial_expression, c(0, 1, 2)
+)
+
+stance_counts <- count_values(
+  beyonce$stance_toward_beyonce, c(1, 2, 3)
+)
+
+defense_counts <- count_values(
+  beyonce$defense_of_beyonce, c(0, 1)
+)
+
+fan_counts <- count_values(
+  beyonce$collective_fan_identity, c(0, 1, 2)
+)
+
+stance_table <- table(
+  beyonce$parasocial_present,
+  beyonce$stance
+)
+
+yes_counts <- stance_table["Yes", ]
+no_counts <- stance_table["No", ]
+
+yes_total <- sum(yes_counts)
+no_total <- sum(no_counts)
+```
+
+## Descriptive Statistics
+
+The final sample consisted of `r n` Instagram comments collected from selected posts on Beyoncé's official Instagram account. Each comment was coded across four variables: parasocial expression, stance toward Beyoncé, defense of Beyoncé, and collective fan identity.
+
+As shown in @tbl-counts, `r para_counts[1]` comments (`r pct(para_counts[1])`%) contained no clear parasocial expression. Another `r para_counts[2]` comments (`r pct(para_counts[2])`%) expressed personal closeness or familiarity, while `r para_counts[3]` comments (`r pct(para_counts[3])`%) expressed an imagined relationship or interaction. Overall, `r yes_total` comments (`r pct(yes_total)`%) contained some form of parasocial expression.
+
+Positive comments were the most common, accounting for `r stance_counts[3]` comments (`r pct(stance_counts[3])`%). Another `r stance_counts[2]` comments (`r pct(stance_counts[2])`%) were neutral, mixed, or unclear, while `r stance_counts[1]` comments (`r pct(stance_counts[1])`%) expressed a negative stance toward Beyoncé.
+
+Explicit defense appeared in `r defense_counts[2]` comments (`r pct(defense_counts[2])`%). Collective fan identity was also uncommon. A total of `r fan_counts[1]` comments (`r pct(fan_counts[1])`%) contained no explicit fan identity, while `r fan_counts[3]` comments (`r pct(fan_counts[3])`%) expressed collective fan identity. Individual fan self-identification appeared in `r fan_counts[2]` comments.
+
+```{r}
+#| label: tbl-counts
+#| tbl-cap: "Frequencies and percentages of coded Instagram comments."
+#| echo: false
+
+make_counts <- function(x, codes, labels, variable) {
+  tibble(
+    Variable = variable,
+    Category = labels,
+    Frequency = as.integer(
+      table(factor(x, levels = codes))
+    ),
+    Percent = round(Frequency / length(x) * 100, 1)
+  )
+}
+
+bind_rows(
+  make_counts(
+    beyonce$parasocial_expression,
+    c(0, 1, 2),
+    c("None", "Personal closeness", "Imagined interaction"),
+    "Parasocial expression"
+  ),
+  make_counts(
+    beyonce$stance_toward_beyonce,
+    c(1, 2, 3),
+    c("Negative", "Neutral/Mixed", "Positive"),
+    "Stance"
+  ),
+  make_counts(
+    beyonce$defense_of_beyonce,
+    c(0, 1),
+    c("Absent", "Present"),
+    "Defense"
+  ),
+  make_counts(
+    beyonce$collective_fan_identity,
+    c(0, 1, 2),
+    c("None", "Individual", "Collective"),
+    "Fan identity"
+  )
+) %>%
+  knitr::kable()
+```
+
+## Figures
+
+```{r}
+#| label: fig-stance
+#| fig-cap: "Distribution of stance toward Beyoncé across sampled Instagram comments."
+#| fig-alt: "A bar chart showing that positive comments were most frequent, followed by neutral or mixed comments and negative comments."
+#| echo: false
+
+ggplot(beyonce, aes(x = stance)) +
+  geom_bar(fill = "steelblue") +
+  labs(
+    x = "Stance",
+    y = "Number of Comments"
+  ) +
+  theme_minimal()
+```
+
+As shown in @fig-stance, positive comments were the most common in the sample. Neutral or mixed comments were the second most common, followed by negative comments.
+
+```{r}
+#| label: fig-parasocial-stance
+#| fig-cap: "Distribution of stance by the presence of parasocial expression."
+#| fig-alt: "A stacked percentage bar chart comparing stance across comments with and without parasocial expression. Positive comments dominate both groups, while negative comments appear only in the group without parasocial expression."
+#| echo: false
+
+ggplot(
+  beyonce,
+  aes(x = parasocial_present, fill = stance)
+) +
+  geom_bar(position = "fill") +
+  scale_y_continuous(
+    labels = scales::percent
+  ) +
+  scale_fill_manual(
+    values = c("#D55E00", "#999999", "#0072B2")
+  ) +
+  labs(
+    x = "Parasocial Expression Present",
+    y = "Percentage of Comments",
+    fill = "Stance"
+  ) +
+  theme_minimal()
+```
+
+As shown in @fig-parasocial-stance, `r pct(yes_counts["Positive"], yes_total)`% of comments containing parasocial expressions were positive, compared with `r pct(no_counts["Positive"], no_total)`% of comments without parasocial expressions. Negative stance appeared in `r yes_counts["Negative"]` comments containing parasocial expressions.
+
+## The Test
+
+The original analysis intended to examine the relationship between parasocial expression and defense of Beyoncé. However, none of the sampled comments contained explicit defense, meaning that the defense variable had no variation. An exploratory analysis was therefore conducted to examine the relationship between parasocial expression and stance toward Beyoncé.
+
+For this analysis, parasocial expression was divided into two categories: present and absent. Fisher's exact test was selected because some expected cell frequencies were small. Cramér's V was calculated to measure the strength of the association.
+
+```{r}
+#| label: association-test
+#| echo: false
+
+fisher_result <- fisher.test(stance_table)
+
+chi <- suppressWarnings(
+  chisq.test(stance_table, correct = FALSE)
+)
+
+cramers_v <- sqrt(
+  as.numeric(chi$statistic) /
+    (sum(stance_table) *
+       min(dim(stance_table) - 1))
+)
+
+fisher_result
+cramers_v
+```
+
+Of the `r yes_total` comments containing parasocial expressions, `r yes_counts["Positive"]` (`r pct(yes_counts["Positive"], yes_total)`%) were positive and `r yes_counts["Neutral/Mixed"]` (`r pct(yes_counts["Neutral/Mixed"], yes_total)`%) were neutral or mixed. Negative stance appeared in `r yes_counts["Negative"]` comments within this group.
+
+Among the `r no_total` comments without parasocial expressions, `r no_counts["Positive"]` (`r pct(no_counts["Positive"], no_total)`%) were positive, `r no_counts["Neutral/Mixed"]` (`r pct(no_counts["Neutral/Mixed"], no_total)`%) were neutral or mixed, and `r no_counts["Negative"]` (`r pct(no_counts["Negative"], no_total)`%) were negative.
+
+Fisher's exact test did not identify a statistically significant association between parasocial expression and stance toward Beyoncé (N = `r n`, p = `r sprintf("%.4f", fisher_result$p.value)`). Degrees of freedom are not applicable to Fisher's exact test. Cramér's V was `r sprintf("%.3f", cramers_v)`, indicating a weak association between the two variables. These results should be treated as exploratory because comments were grouped within posts and some commenters appeared more than once.
+
+## Qualitative Themes
+
+Three recurring themes emerged from a qualitative examination of the sampled Instagram comments: admiration and idealization, perceived personal connection, and criticism and hostility. These themes provide additional context for the quantitative findings.
+
+### Theme 1: Admiration and Idealization
+
+The most noticeable theme throughout the sample was admiration for Beyoncé's appearance, talent, and celebrity status. Many commenters used exaggerated compliments and language that elevated Beyoncé above other celebrities. For example, one commenter wrote, "She's the Moment,the biggest,the largest and the greatest" (Comment 043). Another described Beyoncé as the "Hardest Working Woman in the Game" (Comment 075).
+
+These comments demonstrate how admiration can be expressed through public praise and idealization. However, expressions of admiration did not necessarily contain evidence of a perceived personal relationship. This distinction was consistent with the quantitative findings, in which positive comments were considerably more common than parasocial expressions.
+
+### Theme 2: Perceived Personal Connection
+
+A second theme involved commenters expressing familiarity, emotional closeness, or imagined personal interactions with Beyoncé. One commenter wrote, "You have basically raised me" (Comment 042), suggesting that Beyoncé had played a meaningful role in the commenter's life. Another wrote, "Always and forever my friend" (Comment 137), using language associated with a personal relationship.
+
+Other commenters attempted to initiate direct interactions. For example, one commenter wrote, "Beyoncé please answer my message" (Comment 147). These examples illustrate how Instagram provides a space for users to express perceived personal connections with celebrities, although the comments alone cannot establish the actual strength or nature of those relationships.
+
+### Theme 3: Criticism and Hostility
+
+Although positive comments dominated the sample, some commenters expressed criticism, disapproval, or hostility toward Beyoncé. The nature of these comments varied. One commenter questioned Beyoncé's clothing choices by asking, "Why are you promoting fur and animal cruelty?" (Comment 001). Another wrote, "A damn robot on stage" (Comment 118), expressing criticism of her performance.
+
+These examples demonstrate that the comment sections were not exclusively supportive spaces. Despite the presence of negative comments, no sampled comments met the codebook's definition of explicit defense. The presence of criticism did not necessarily produce observable defensive responses within the selected sample.

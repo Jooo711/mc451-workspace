@@ -1,0 +1,311 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Parasocial Expressions: A Content Analysis of Beyoncé’s Instagram Comments",
+    "section": "",
+    "text": "Abstract\nThis study examines how expressions of parasocial connection relate to attitudes toward Beyoncé, defensive behavior, and collective fan identity within Instagram comments. Guided by parasocial relationship theory, the study investigates whether expressions of perceived personal attachment are associated with supportive forms of online engagement. A quantitative content analysis was conducted on 150 comments collected from ten of Beyoncé’s Instagram posts. Each comment was classified according to parasocial expression, stance toward Beyoncé, defensive behavior, and collective fan identity. The results revealed that 70% of comments expressed positive attitudes toward Beyoncé, while 14.7% contained parasocial expressions and 1.3% expressed collective fan identity. No comments contained explicit defensive behavior, preventing a statistical test of the original hypothesis. An exploratory Fisher’s exact test revealed no statistically significant association between parasocial expression and stance toward Beyoncé (p = 0.1155), with a small effect size (Cramér’s V = 0.155). These findings suggest that general admiration and expressions of parasocial connection represent distinct forms of online celebrity engagement. The study contributes to parasocial relationship research by examining naturally occurring social media communication while acknowledging the limitations of interpreting personal attachment through public comments.\nReferences follow APA 7th edition.",
+    "crumbs": [
+      "Abstract"
+    ]
+  },
+  {
+    "objectID": "01-introduction.html",
+    "href": "01-introduction.html",
+    "title": "1  Introduction",
+    "section": "",
+    "text": "1.1 The Question\nThis study examines how expressions of parasocial connection relate to attitudes toward Beyoncé and fan identity in Instagram comments. Specifically, it investigates whether comments that express a perceived personal connection with Beyoncé differ from comments that do not have a connection. Through a content analysis of 150 comments collected from ten Instagram posts, this study explores how different forms of celebrity attachment and audience engagement appear in online communication.\nSocial media has changed the way audiences interact with celebrities. Platforms such as Instagram allow public figures to share aspects of their personal and professional lives while providing audiences with opportunities to respond directly. These interactions can contribute to feelings of familiarity and perceived closeness, even when a personal relationship between the celebrity and the audience member does not exist. Other research has identified associations between celebrity social media use, self-disclosure, audience engagement, and the development of parasocial relationships (Chung & Cho, 2017; Kim & Song, 2016).\nBeyoncé provides an interesting case for examining these relationships because of her popularity and her recognizable fan community, known as the BeyHive. Her Instagram comment sections provide a space where users can express admiration, criticism, emotional attachment, and identification with other fans. However, expressing support for a celebrity does not necessarily indicate that someone perceives a personal relationship with that individual. Distinguishing general admiration from expressions of personal connection is therefore an important part of understanding online celebrity fandom.\nMuch of the existing research on parasocial relationships relies on surveys and participants’ self-reported experiences (Sheng et al., 2025). This study approaches the subject differently by examining naturally occurring public comments. Rather than asking participants how connected they feel to Beyoncé, the study analyzes how potential indicators of those connections appear in their language. Although this approach cannot determine commenters’ actual psychological attachments or motivations, it can identify patterns in how parasocial connection, support, criticism, and fan identity are publicly expressed.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "01-introduction.html#what-earlier-studies-found",
+    "href": "01-introduction.html#what-earlier-studies-found",
+    "title": "1  Introduction",
+    "section": "1.2 What Earlier Studies Found",
+    "text": "1.2 What Earlier Studies Found\nPrevious research on parasocial relationships has examined how audiences develop emotional connections with media figures and how social media influences these connections. Sheng et al. (2025) distinguish parasocial interactions, which occur during individual encounters with media figures, from parasocial relationships, which develop over time and extend beyond individual media experiences. This distinction is important because a single interaction with a celebrity’s content does not necessarily indicate an established emotional attachment.\nSocial media has created additional opportunities for these relationships to develop. Kim and Song (2016) examined celebrity self-disclosure on social media and its relationship with audiences’ perceptions of social presence and parasocial interaction. Similarly, Chung and Cho (2017) explored how interactions with celebrities through social media contribute to parasocial relationships and perceptions of trust. Together, these studies suggest that social media can make celebrities appear more accessible and personally relatable to their audiences.\nThe frequency and nature of celebrity communication may also influence audience perceptions. Ledbetter and Redd (2016) examined the relationship between celebrity posting frequency, parasocial interaction, and perceived credibility. Their research provides additional insight into how celebrities’ communication practices can influence the ways audiences perceive them. On platforms such as Instagram, repeated exposure to celebrity content creates opportunities for users to develop familiarity and express personal reactions through comments. Parasocial relationships have also been examined in connection with fan loyalty and commitment. Lacap et al. (2024) investigated parasocial relationships within the BTS fan community, examining connections between celebrity attachment, trust, and loyalty. Although BTS and Beyoncé represent different musical fandoms, this research provides a useful foundation for examining how perceived relationships with musicians may relate to supportive attitudes and participation in fan communities.\nAdditional research has examined the characteristics that contribute to the development of parasocial relationships. Aw and Chuah (2021) found that characteristics such as attractiveness, prestige, and expertise were positively associated with parasocial relationships. Similarly, Kim and Kim (2020) identified connections between perceived friendship with celebrities and outcomes such as commitment, loyalty, and personal well-being. These findings suggest that engagement with celebrities can extend beyond entertainment and involve a sense of emotional connection.\nInstagram provides a particularly relevant environment for studying these relationships. Um (2022) found that social media interaction positively influenced parasocial relationships and that these relationships contributed to favorable attitudes toward Instagram. Furthermore, boyd (2026) argues that contemporary social media platforms have increasingly shifted toward the consumption of content produced by individuals whom users do not personally know. These perspectives help explain why Instagram is an appropriate setting for examining how audiences express perceived personal connections with celebrities.\nHowever, celebrity attachment does not always produce the same outcomes. Griffiths (2024) discusses both positive and negative aspects of celebrity worship, illustrating the complexity of emotional involvement with public figures. This distinction is relevant to the present study because admiration, emotional attachment, and defensive behavior are related concepts but should not automatically be treated as equivalent. A person may express appreciation for Beyoncé’s music or appearance without suggesting that they share a personal connection with her.\nMore recent research has also explored the relationship between parasocial attachment and broader social experiences. Ouvrein (2026) examined parasocial relationships in connection with loneliness, friendships, and social media engagement. Zhou and Gu (2026) investigated celebrity worship and anxiety, further demonstrating that celebrity attachment can be associated with different psychological and social experiences. Although the present study does not measure mental health or individual motivations, these studies highlight the importance of examining different forms of celebrity attachment separately. Despite the existing research on parasocial relationships, social media engagement, and celebrity loyalty, there remains room to investigate how these concepts appear in naturally occurring online communication. Sheng et al. (2025) identify surveys as a dominant research method within parasocial relationship scholarship, while approaches such as content analysis are less common. Surveys provide valuable information about participants’ reported experiences, but content analysis offers an opportunity to examine the language audiences use when publicly interacting with celebrity content.\nThe present study builds upon this literature by examining Instagram comments associated with Beyoncé. It focuses on four observable characteristics: parasocial expression, stance toward Beyoncé, defense of Beyoncé, and collective fan identity. The study examines whether expressions of personal connection appear alongside positive attitudes, defensive behavior, or identification with the BeyHive. Rather than measuring the psychological strength of parasocial relationships, this research contributes to the existing literature by examining how potential indicators of these relationships are expressed in public online communication.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "01-introduction.html#the-theory",
+    "href": "01-introduction.html#the-theory",
+    "title": "1  Introduction",
+    "section": "1.3 The Theory",
+    "text": "1.3 The Theory\nThis study is guided by parasocial relationship theory, which explains how individuals develop perceived personal relationships with media figures despite the largely one-sided nature of these connections. Through repeated exposure to a celebrity’s content, audiences may develop feelings of familiarity, emotional closeness, and personal attachment. Social media can strengthen these perceptions by providing audiences with greater access to celebrities’ personal lives and opportunities for direct engagement (Kim & Song, 2016; Chung & Cho, 2017).\nWhen individuals develop a perceived emotional connection with a celebrity, they may become more invested in that celebrity’s success, reputation, and public image. In the context of Beyoncé’s Instagram comment sections, parasocial relationship theory leads to the expectation that comments expressing personal attachment will be more likely to communicate positive attitudes toward Beyoncé. These expressions may also appear alongside attempts to defend her against criticism or demonstrate identification with her fan community.\nHowever, the theory does not suggest that every positive comment represents a parasocial relationship. Individuals can admire a celebrity’s appearance, music, or accomplishments without experiencing a perceived personal connection. For this reason, the present study treats parasocial expression, stance, defensive behavior, and collective fan identity as separate variables.\nBy applying parasocial relationship theory to public Instagram comments, this study examines whether observable patterns of audience communication align with theoretical expectations. The analysis focuses on expressed behavior rather than attempting to determine the actual emotional or psychological relationships that commenters have with Beyoncé.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "01-introduction.html#research-questions-and-hypotheses",
+    "href": "01-introduction.html#research-questions-and-hypotheses",
+    "title": "1  Introduction",
+    "section": "1.4 Research Questions and Hypotheses",
+    "text": "1.4 Research Questions and Hypotheses\nBased on the existing literature and parasocial relationship theory, this study examines the following research questions and hypothesis:\nRQ1: How frequently do expressions of parasocial connection appear in comments under Beyoncé’s Instagram posts?\nRQ2: What is the relationship between parasocial expression and explicit defense of Beyoncé in Instagram comments?\nRQ3: How frequently do commenters express individual or collective fan identity under Beyoncé’s Instagram posts?\nH1: Comments containing parasocial expressions will be more likely to contain explicit defense of Beyoncé than comments without parasocial expressions.\nExploratory RQ4: Is the presence of parasocial expression associated with the stance expressed toward Beyoncé in Instagram comments?\nThe exploratory research question was introduced during the analysis because the defense variable contained no variation, preventing a statistical test of H1.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html",
+    "href": "02-methods.html",
+    "title": "2  Methods",
+    "section": "",
+    "text": "2.1 Unit of Analysis\nThis study used a content analysis approach to examine how Instagram users express parasocial connections, attitudes, defense, and fan identity toward Beyoncé. Content analysis was selected because it allows publicly available communication to be examined systematically without directly surveying or interviewing social media users.\nThe unit of analysis was one individual top-level Instagram comment under a post published on Beyoncé’s official Instagram account. Each comment was treated as a separate observation, regardless of its length or the number of times its author appeared in the sample. The study focused on observable expressions within comments rather than attempting to determine commenters’ private feelings, personal characteristics, or actual relationship strength with Beyoncé.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html#data-source",
+    "href": "02-methods.html#data-source",
+    "title": "2  Methods",
+    "section": "2.2 Data Source",
+    "text": "2.2 Data Source\nThe data were collected from publicly available comments on Beyoncé’s official Instagram account. The population of interest consisted of English-language comments published under posts between October 2024 and November 2026. The posts included in the final sample were dated between February 5, 2025, and November 25, 2026.\nInstagram was selected because it provides a direct communication space where celebrities can share content and audience members can publicly respond. These interactions provide opportunities to observe expressions of admiration, perceived personal connection, criticism, and fan identity.\nThe eligibility rules required comments to contain at least one word, be understandable in English, and appear as top-level comments. Replies to other comments, emoji-only comments, obvious advertisements, promotional spam, and clearly automated comments were excluded under the sampling protocol. Comments were not excluded simply because they were negative, brief, or unrelated to parasocial relationships. Usernames were not included in the analytical dataset.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html#sample",
+    "href": "02-methods.html#sample",
+    "title": "2  Methods",
+    "section": "2.3 Sample",
+    "text": "2.3 Sample\nThe final sample consisted of 150 comments collected from 10 Instagram posts, with 15 comments collected from each post. The original sampling plan proposed collecting 250 comments, with 25 comments per post. However, the sample size was reduced before final collection to make the project manageable within the available time. The number of posts remained unchanged to maintain variety across different posts.\nThe comment selection procedure was based on collecting the first 15 eligible comments displayed by Instagram under each selected post. This approach was intended to reduce the possibility of intentionally selecting comments that supported the research expectations.\nAlthough the original sampling plan proposed selecting posts at fixed intervals throughout the population date range, the final posts were not evenly distributed across that period. Several posts were concentrated within particular months. Therefore, the final sample should be understood as a practical, platform-dependent sample rather than a strictly systematic or random sample.\nSome identical comments appeared under different posts and were submitted by the same Instagram profiles. These comments were retained because the unit of analysis was the individual comment rather than the individual commenter, and repetition alone was not considered sufficient evidence of automation. However, repeated participation introduces a limitation concerning the independence of observations.\nInstagram’s comment-ranking system also influences which comments are displayed. Consequently, the sample cannot be assumed to represent all comments on Beyoncé’s account or the entire BeyHive community.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html#the-codebook",
+    "href": "02-methods.html#the-codebook",
+    "title": "2  Methods",
+    "section": "2.4 The Codebook",
+    "text": "2.4 The Codebook\nThe codebook was developed following an initial qualitative examination of 30 comments across five Instagram posts. This preliminary examination helped identify recurring patterns of admiration, criticism, emotional connection, and fan-related language. A subsequent 20-comment pilot study helped clarify the coding rules and identify potentially ambiguous expressions.\nFour variables were included in the final codebook.\nParasocial expression measured whether a comment contained language suggesting a perceived personal connection with Beyoncé. Comments were coded as 0 when no clear parasocial expression was present, 1 when personal closeness or familiarity was expressed, and 2 when an imagined personal relationship or interaction was expressed. General compliments and expressions of admiration were not automatically classified as parasocial.\nStance toward Beyoncé measured the overall attitude expressed toward the artist. Comments were coded as 1 for negative attitudes, 2 for neutral, mixed, or unclear attitudes, and 3 for positive attitudes. The coding focused on attitudes toward Beyoncé rather than unrelated subjects mentioned in the comments.\nDefense of Beyoncé measured whether a comment explicitly defended Beyoncé against criticism or negative claims. Comments were coded as 0 when defense was absent and 1 when explicit defense was present. General support, praise, and admiration were not sufficient to qualify as defensive behavior.\nCollective fan identity measured whether commenters explicitly identified themselves as fans or members of a fan community. Comments were coded as 0 when no explicit fan identity was present, 1 when individual fan identity was expressed, and 2 when collective fan identity was expressed. References to the BeyHive or language indicating membership in a shared fan community qualified when the intended meaning was clear.\nEach variable was coded independently to avoid assuming that the presence of one characteristic automatically indicated the presence of another. The full codebook is in Appendix A.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html#cases-that-did-not-fit",
+    "href": "02-methods.html#cases-that-did-not-fit",
+    "title": "2  Methods",
+    "section": "2.5 Cases That Did Not Fit",
+    "text": "2.5 Cases That Did Not Fit\nSome comments were difficult to classify because Instagram users frequently communicate through slang, sarcasm, emojis, exaggerated language, and short expressions. Conservative coding rules were applied to reduce the possibility of assigning meanings that were not clearly supported by the comment itself.\nFor example, terms such as “queen” and “goddess” were not automatically treated as parasocial expressions because they could simply communicate admiration. Similarly, supportive comments were not classified as defensive unless they explicitly responded to criticism or negative claims.\nWhen the target or meaning of a comment was unclear, the neutral, mixed, or unclear stance category was available. When evidence of parasocial expression, defense, or fan identity was insufficient, the corresponding absence category was used. Coding notes were included to document ambiguous interpretations where appropriate.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html#preparing-the-data",
+    "href": "02-methods.html#preparing-the-data",
+    "title": "2  Methods",
+    "section": "2.6 Preparing the Data",
+    "text": "2.6 Preparing the Data\nThe final 150 comments were compiled into a document and organized according to their associated Instagram posts. Each comment was assigned a unique identification number.\nThe analytical dataset was imported into R using the tidyverse package. Data validation confirmed that the dataset contained 150 observations, 150 unique comment identification numbers, and 15 comments associated with each of the 10 posts. No missing values were identified in the four coded variables.\nFrequencies and percentages were calculated for each variable. Parasocial expression was also converted into a binary variable indicating whether any parasocial expression was present. Stance codes were assigned readable category labels for statistical analysis and visualization.\nBecause the defense variable contained no variation, an exploratory analysis was conducted using Fisher’s exact test to examine the association between parasocial expression and stance toward Beyoncé. Cramér’s V was calculated to measure the strength of the association. Tables and figures were generated using R and incorporated into the reproducible Quarto document.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html#reliability",
+    "href": "02-methods.html#reliability",
+    "title": "2  Methods",
+    "section": "2.7 Reliability",
+    "text": "2.7 Reliability\nBefore the final sample was collected, a pilot study was conducted using 20 comments from two Instagram posts dated November 25 and November 22, 2025. Ten eligible comments were collected from each post. The initial coding pass took approximately 15 minutes.\nTo assess coding stability, the first 10 comments were recoded. Each comment contained four coded variables, resulting in 40 individual coding comparisons. All 40 decisions matched between the two recorded coding passes, producing an observed percent agreement of 100%.\nA single-coder limitation was present because only one human researcher participated in the coding process. Additionally, all recoded comments came from one post, and several coding categories were uncommon or absent in the pilot.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "03-results.html",
+    "href": "03-results.html",
+    "title": "3  Results",
+    "section": "",
+    "text": "3.1 Descriptive Statistics\nThe final sample consisted of 150 Instagram comments collected from selected posts on Beyoncé’s official Instagram account. Each comment was coded across four variables: parasocial expression, stance toward Beyoncé, defense of Beyoncé, and collective fan identity.\nAs shown in Table 3.1, 128 comments (85.3%) contained no clear parasocial expression. Another 8 comments (5.3%) expressed personal closeness or familiarity, while 14 comments (9.3%) expressed an imagined relationship or interaction. Overall, 22 comments (14.7%) contained some form of parasocial expression.\nPositive comments were the most common, accounting for 105 comments (70.0%). Another 27 comments (18.0%) were neutral, mixed, or unclear, while 18 comments (12.0%) expressed a negative stance toward Beyoncé.\nExplicit defense appeared in 0 comments (0.0%). Collective fan identity was also uncommon. A total of 148 comments (98.7%) contained no explicit fan identity, while 2 comments (1.3%) expressed collective fan identity. Individual fan self-identification appeared in 0 comments.\nTable 3.1: Frequencies and percentages of coded Instagram comments.\n\n\n\n\n\n\nVariable\nCategory\nFrequency\nPercent\n\n\n\n\nParasocial expression\nNone\n128\n85.3\n\n\nParasocial expression\nPersonal closeness\n8\n5.3\n\n\nParasocial expression\nImagined interaction\n14\n9.3\n\n\nStance\nNegative\n18\n12.0\n\n\nStance\nNeutral/Mixed\n27\n18.0\n\n\nStance\nPositive\n105\n70.0\n\n\nDefense\nAbsent\n150\n100.0\n\n\nDefense\nPresent\n0\n0.0\n\n\nFan identity\nNone\n148\n98.7\n\n\nFan identity\nIndividual\n0\n0.0\n\n\nFan identity\nCollective\n2\n1.3",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Results</span>"
+    ]
+  },
+  {
+    "objectID": "03-results.html#figures",
+    "href": "03-results.html#figures",
+    "title": "3  Results",
+    "section": "3.2 Figures",
+    "text": "3.2 Figures\n\n\n\n\n\n\n\n\nFigure 3.1: Distribution of stance toward Beyoncé across sampled Instagram comments.\n\n\n\n\n\nAs shown in Figure 3.1, positive comments were the most common in the sample. Neutral or mixed comments were the second most common, followed by negative comments.\n\n\n\n\n\n\n\n\nFigure 3.2: Distribution of stance by the presence of parasocial expression.\n\n\n\n\n\nAs shown in Figure 3.2, 77.3% of comments containing parasocial expressions were positive, compared with 68.8% of comments without parasocial expressions. Negative stance appeared in 0 comments containing parasocial expressions.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Results</span>"
+    ]
+  },
+  {
+    "objectID": "03-results.html#the-test",
+    "href": "03-results.html#the-test",
+    "title": "3  Results",
+    "section": "3.3 The Test",
+    "text": "3.3 The Test\nThe original analysis intended to examine the relationship between parasocial expression and defense of Beyoncé. However, none of the sampled comments contained explicit defense, meaning that the defense variable had no variation. An exploratory analysis was therefore conducted to examine the relationship between parasocial expression and stance toward Beyoncé.\nFor this analysis, parasocial expression was divided into two categories: present and absent. Fisher’s exact test was selected because some expected cell frequencies were small. Cramér’s V was calculated to measure the strength of the association.\n\n\n\n    Fisher's Exact Test for Count Data\n\ndata:  stance_table\np-value = 0.1155\nalternative hypothesis: two.sided\n\n\n[1] 0.1551049\n\n\nOf the 22 comments containing parasocial expressions, 17 (77.3%) were positive and 5 (22.7%) were neutral or mixed. Negative stance appeared in 0 comments within this group.\nAmong the 128 comments without parasocial expressions, 88 (68.8%) were positive, 22 (17.2%) were neutral or mixed, and 18 (14.1%) were negative.\nFisher’s exact test did not identify a statistically significant association between parasocial expression and stance toward Beyoncé (N = 150, p = 0.1155). Degrees of freedom are not applicable to Fisher’s exact test. Cramér’s V was 0.155, indicating a weak association between the two variables. These results should be treated as exploratory because comments were grouped within posts and some commenters appeared more than once.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Results</span>"
+    ]
+  },
+  {
+    "objectID": "03-results.html#qualitative-themes",
+    "href": "03-results.html#qualitative-themes",
+    "title": "3  Results",
+    "section": "3.4 Qualitative Themes",
+    "text": "3.4 Qualitative Themes\nThree recurring themes emerged from a qualitative examination of the sampled Instagram comments: admiration and idealization, perceived personal connection, and criticism and hostility. These themes provide additional context for the quantitative findings.\n\n3.4.1 Theme 1: Admiration and Idealization\nThe most noticeable theme throughout the sample was admiration for Beyoncé’s appearance, talent, and celebrity status. Many commenters used exaggerated compliments and language that elevated Beyoncé above other celebrities. For example, one commenter wrote, “She’s the Moment,the biggest,the largest and the greatest” (Comment 043). Another described Beyoncé as the “Hardest Working Woman in the Game” (Comment 075).\nThese comments demonstrate how admiration can be expressed through public praise and idealization. However, expressions of admiration did not necessarily contain evidence of a perceived personal relationship. This distinction was consistent with the quantitative findings, in which positive comments were considerably more common than parasocial expressions.\n\n\n3.4.2 Theme 2: Perceived Personal Connection\nA second theme involved commenters expressing familiarity, emotional closeness, or imagined personal interactions with Beyoncé. One commenter wrote, “You have basically raised me” (Comment 042), suggesting that Beyoncé had played a meaningful role in the commenter’s life. Another wrote, “Always and forever my friend” (Comment 137), using language associated with a personal relationship.\nOther commenters attempted to initiate direct interactions. For example, one commenter wrote, “Beyoncé please answer my message” (Comment 147). These examples illustrate how Instagram provides a space for users to express perceived personal connections with celebrities, although the comments alone cannot establish the actual strength or nature of those relationships.\n\n\n3.4.3 Theme 3: Criticism and Hostility\nAlthough positive comments dominated the sample, some commenters expressed criticism, disapproval, or hostility toward Beyoncé. The nature of these comments varied. One commenter questioned Beyoncé’s clothing choices by asking, “Why are you promoting fur and animal cruelty?” (Comment 001). Another wrote, “A damn robot on stage” (Comment 118), expressing criticism of her performance.\nThese examples demonstrate that the comment sections were not exclusively supportive spaces. Despite the presence of negative comments, no sampled comments met the codebook’s definition of explicit defense. The presence of criticism did not necessarily produce observable defensive responses within the selected sample.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Results</span>"
+    ]
+  },
+  {
+    "objectID": "04-discussion.html",
+    "href": "04-discussion.html",
+    "title": "4  Discussion",
+    "section": "",
+    "text": "4.1 Answering the Question\nThe findings of this study indicate that parasocial expressions are present within Beyoncé’s Instagram comment sections, but the study did not establish a statistically significant association between parasocial expression and stance toward Beyoncé. The absence of defensive behavior and the rarity of collective fan identity also limited the examination of these relationships. Although most comments expressed positive attitudes toward Beyoncé, relatively few contained language suggesting a perceived personal relationship with her.\nParasocial relationship theory led to the expectation that individuals expressing personal attachment to Beyoncé would demonstrate greater emotional investment in her public image and would therefore be more likely to defend her against criticism. However, none of the 150 comments analyzed contained explicit defensive behavior as defined by the study’s codebook. As a result, the original hypothesis could not be statistically tested. This finding neither confirms nor contradicts the theoretical prediction regarding defense, but demonstrates that defensive behavior was not identifiable within the selected sample.\nThe exploratory analysis of parasocial expression and stance revealed that 77.3% of comments containing parasocial expressions were positive, compared with 68.8% of comments without parasocial expressions. Although this difference aligns with the theoretical expectation that perceived personal attachment may be associated with more favorable attitudes, the relationship was not statistically significant.\nAnother important finding was the distinction between general admiration and parasocial expression. While 70% of the comments expressed positive attitudes toward Beyoncé, only 14.7% contained identifiable parasocial expressions. This suggests that positive engagement with celebrity content should not automatically be interpreted as evidence of a perceived personal relationship.\nCollective fan identity was also uncommon within the sample, appearing in only 2 comments. Although Beyoncé is associated with a recognizable fan community, explicit identification with that community was rarely expressed in the comments analyzed. This does not establish that the commenters lacked a sense of belonging to the BeyHive; rather, such identification was rarely expressed explicitly.\nOverall, the descriptive findings partially align with the expectations established by parasocial relationship theory, but the statistical evidence was insufficient to confirm the proposed relationships. The findings suggest that admiration, perceived personal connection, defensive behavior, and collective fan identity should be examined separately rather than treated as interchangeable indicators of celebrity attachment.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Discussion</span>"
+    ]
+  },
+  {
+    "objectID": "04-discussion.html#significance-and-size",
+    "href": "04-discussion.html#significance-and-size",
+    "title": "4  Discussion",
+    "section": "4.2 Significance and Size",
+    "text": "4.2 Significance and Size\nThe exploratory Fisher’s exact test examining the relationship between parasocial expression and stance toward Beyoncé produced a p-value of 0.1155. Because this value exceeds the conventional significance threshold of 0.05, the relationship was not statistically significant. Therefore, the study does not provide sufficient statistical evidence to conclude that parasocial expression is associated with stance toward Beyoncé. However, this does not establish that no relationship exists.\nThe strength of the association was measured using Cramér’s V, which produced a value of 0.155, indicating a small association. In practical terms, although comments containing parasocial expressions were somewhat more likely to express positive attitudes toward Beyoncé, the overall association between the two variables was weak.\nThe distinction between statistical significance and effect size is important when interpreting these findings. The observed association was both statistically nonsignificant and small in magnitude. Although the descriptive results were consistent with the theoretical expectation that personal attachment may be associated with favorable attitudes, the evidence was not strong enough to draw a definitive conclusion.\nAdditionally, the original hypothesis concerning defensive behavior could not be evaluated statistically because no comments contained explicit defense of Beyoncé. Consequently, neither statistical significance nor effect size could be determined for that relationship. Future research using a larger and more diverse sample of comments may provide additional opportunities to examine these relationships.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Discussion</span>"
+    ]
+  },
+  {
+    "objectID": "04-discussion.html#limits",
+    "href": "04-discussion.html#limits",
+    "title": "4  Discussion",
+    "section": "4.3 Limits",
+    "text": "4.3 Limits\nSeveral limitations should be considered when interpreting the findings of this study. First, the study involved one human researcher for the final sample. Although the pilot stability assessment resulted in 100% observed agreement across the ten recoded comments, this assessment involved a small subset of comments and an immediate second coding pass. The agreement figure does not establish long-term coding stability or independent intercoder reliability across the final sample.\nThe absence of an independent second coder limits confidence in the consistency of the coding decisions. A second coder would have allowed the study to assess intercoder reliability and identify potential differences in interpretation. The measurement of parasocial expression is particularly vulnerable to subjective judgment because distinguishing general admiration from perceived personal attachment can be difficult. Commenters may use affectionate language, humor, exaggeration, or familiar expressions without necessarily suggesting a personal relationship with Beyoncé. Disagreements in this variable could have affected both the reported frequency of parasocial expressions and the observed association between parasocial expression and stance.\nThe absence of defensive behavior is another finding that should be interpreted cautiously. Although no comments met the operational definition of defense, another coder may have interpreted certain statements differently. Independent coding would have provided greater confidence in the distinction between general support and explicit defense against criticism.\nAnother limitation concerns the sample size and scope of the study. The analysis included 150 comments from ten Instagram posts, representing only a small portion of the broader online conversation surrounding Beyoncé. The findings cannot be generalized to the entire BeyHive, all Beyoncé fans, or audiences on other social media platforms. Different posts, particularly those involving controversy or public criticism, may produce different patterns of audience engagement.\nThe sampling procedure was also influenced by Instagram’s comment-ranking system. Because the platform does not display every comment in an entirely random order, the selected comments may not accurately reflect the complete population of comments. Additionally, some individuals contributed repeated comments across multiple posts. Although these comments were retained as separate observations, repeated participation and the grouping of comments within posts may violate the assumption of independent observations. Consequently, the statistical findings should be interpreted cautiously.\nFinally, content analysis is limited to observable communication. The study cannot determine commenters’ actual emotional attachments, personal motivations, demographic characteristics, or frequency of exposure to Beyoncé’s content. The absence of parasocial language in a comment does not necessarily indicate the absence of a parasocial relationship.\nFuture research could address these limitations by incorporating multiple independent coders, expanding the sample across additional posts and social media platforms, and examining interactions within comment reply threads. These approaches could provide a more comprehensive understanding of how parasocial relationships relate to online celebrity fandom and defensive behavior.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Discussion</span>"
+    ]
+  },
+  {
+    "objectID": "05-reflection.html",
+    "href": "05-reflection.html",
+    "title": "Reflection",
+    "section": "",
+    "text": "One of the most challenging parts of this research project was distinguishing parasocial expressions from general admiration in Beyoncé’s Instagram comments. Before collecting and coding the data, I expected this distinction to be relatively straightforward, but many comments contained affectionate language, humor, and exaggerated statements that were difficult to classify. One coding rule that became less clear during the process was determining whether familiar terms of affection represented a perceived personal relationship or were simply common expressions within celebrity fandom. I also learned that the data could not answer every question I originally intended to investigate. Because none of the sampled comments contained explicit defensive behavior, I was unable to test my original hypothesis about the relationship between parasocial expression and defense of Beyoncé. Additionally, analyzing comments did not allow me to determine how emotionally connected individuals actually felt to her. If I were to conduct this study again, I would refine the coding rules further, involve a second independent coder, and select a wider variety of Instagram posts, including posts that generated more controversy or criticism. Overall, this project helped me understand the importance of developing clear operational definitions, recognizing the limitations of a research method, and interpreting findings based on what the data actually show rather than what I initially expected to find.",
+    "crumbs": [
+      "Reflection"
+    ]
+  },
+  {
+    "objectID": "references.html",
+    "href": "references.html",
+    "title": "References",
+    "section": "",
+    "text": "Aw, E. C.-X., & Chuah, S. H.-W. (2021). “Stop the unattainable ideal for an ordinary me!” Fostering parasocial relationships with social media influencers: The role of self-discrepancy. Journal of Business Research, 132, 146–157. https://doi.org/10.1016/j.jbusres.2021.04.025\nboyd, d. (2026). Social media is now parasocial media. Social Media + Society, 12(2). https://doi.org/10.1177/20563051261437487\nChung, S., & Cho, H. (2017). Fostering parasocial relationships with celebrities on social media: Implications for celebrity endorsement. Psychology & Marketing, 34(4), 481–495. https://doi.org/10.1002/mar.21001\nGriffiths, M. D. (2024). Celebrity worship, social media use, and mental health. BiD: Textos Universitaris de Biblioteconomia i Documentació, (52). https://doi.org/10.1344/bid2024.52.02\nKim, J., & Song, H. (2016). Celebrity’s self-disclosure on Twitter and parasocial relationships: A mediating role of social presence. Computers in Human Behavior, 62, 570–577. https://doi.org/10.1016/j.chb.2016.03.083\nKim, M., & Kim, J. (2020). How does a celebrity make fans happy? Interaction between celebrities and fans in the social media context. Computers in Human Behavior, 111, Article 106419. https://doi.org/10.1016/j.chb.2020.106419\nLacap, J. P. G., Cruz, M. R. M., Bayson, A. J., Molano, R., & Garcia, J. G. (2024). Parasocial relationships and social media interactions: Building brand credibility and loyalty. Spanish Journal of Marketing - ESIC, 28(1), 77–97. https://doi.org/10.1108/SJME-09-2022-0190\nLedbetter, A. M., & Redd, S. M. (2016). Celebrity credibility on social media: A conditional process analysis of online self-disclosure attitude as a moderator of posting frequency and parasocial interaction. Western Journal of Communication, 80(5), 601–618. https://doi.org/10.1080/10570314.2016.1187286\nOuvrein, G. (2026). I’ll be online for you: Parasocial relationships with social media influencers, loneliness and the mediating role of real friendships. Current Psychology, 45(3), Article 198. https://doi.org/10.1007/s12144-025-08630-0\nSheng, J., Kostyk, A., & Chatzipanagiotou, K. (2025). From parasocial interaction to parasocial relationship: A review and research agenda. International Journal of Consumer Studies, 49(2), Article e70038. https://doi.org/10.1111/ijcs.70038\nUm, N. (2022). How does celebrity-based brand endorsement work in social media?—The Instagram context. Social Sciences, 11(8), Article 342. https://doi.org/10.3390/socsci11080342\nZhou, W., & Gu, J. (2026). The cost of celebrity worship: A longitudinal study of sports celebrity worship, appearance perfectionism, and generalized anxiety disorder in college students. BMC Psychology, 14(1), Article 976. https://doi.org/10.1186/s40359-026-04739-4",
+    "crumbs": [
+      "References"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html",
+    "href": "appendix-codebook.html",
+    "title": "Appendix A — Codebook",
+    "section": "",
+    "text": "Appendix A: Codebook",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Codebook</span>"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html#study-overview",
+    "href": "appendix-codebook.html#study-overview",
+    "title": "Appendix A — Codebook",
+    "section": "A.1 Study Overview",
+    "text": "A.1 Study Overview\nThis codebook was developed to examine expressions of parasocial connection, admiration, criticism, defensive behavior, and fan identity in public Instagram comments beneath posts published by Beyoncé. The instrument focuses on observable language rather than attempting to determine the private emotions, intentions, or psychological attachments of individual commenters.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Codebook</span>"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html#unit-of-analysis-and-inclusion-rules",
+    "href": "appendix-codebook.html#unit-of-analysis-and-inclusion-rules",
+    "title": "Appendix A — Codebook",
+    "section": "A.2 Unit of Analysis and Inclusion Rules",
+    "text": "A.2 Unit of Analysis and Inclusion Rules\nThe unit of analysis is one public, English-language, top-level comment beneath a selected post on Beyoncé’s official Instagram account. Each eligible comment represents one row in the dataset and receives a unique identification number.\nEligible comments must contain at least one readable word. Both written language and accompanying emojis are considered when coding. Replies to other comments, emoji-only comments, obvious advertisements, promotional spam, unreadable text, and non-English comments are excluded.\nComments suspected of being automated are excluded only when observable evidence supports that determination. A comment is not excluded simply because it is short, enthusiastic, or repetitive. When it cannot be determined, the comment is retained if it otherwise meets the inclusion requirements.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Codebook</span>"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html#variable-1-parasocial-expression",
+    "href": "appendix-codebook.html#variable-1-parasocial-expression",
+    "title": "Appendix A — Codebook",
+    "section": "A.3 Variable 1: Parasocial Expression",
+    "text": "A.3 Variable 1: Parasocial Expression\nVariable name: parasocial_expression\nConceptual definition: An observable expression in which a commenter presents Beyoncé as personally familiar, emotionally close, or involved in an imagined personal relationship or interaction.\nOperational definition: Read the entire comment and determine whether its language communicates more than ordinary admiration. Identify expressions of personal familiarity, emotional closeness, or an imagined personal exchange involving Beyoncé.\nLevel of measurement: Ordinal. The categories distinguish increasingly explicit forms of relational language but do not measure the actual psychological strength of a parasocial relationship.\n\n\n\nCode\nMeaning\n\n\n\n\n0\nNo clear parasocial expression\n\n\n1\nPersonal closeness or familiarity\n\n\n2\nImagined personal relationship or interaction\n\n\n\nIllustrative examples:\n\n“This look is beautiful” = 0\n“I feel like I’ve known you forever” = 1\n“Mother, please shower us with your grace” = 2 when the wording communicates an imagined personal exchange.\n\nEdge-case decision rules:\n\nGeneral praise and admiration are not automatically classified as parasocial expressions.\nExpressions such as “I love you,” “queen,” and “Mother” may represent conventional fan language rather than personal attachment.\nDirectly addressing Beyoncé does not automatically establish a parasocial expression.\nWhen there is insufficient evidence of personal closeness or imagined interaction, assign code 0 and document the uncertainty.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Codebook</span>"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html#variable-2-stance-toward-beyoncé",
+    "href": "appendix-codebook.html#variable-2-stance-toward-beyoncé",
+    "title": "Appendix A — Codebook",
+    "section": "A.4 Variable 2: Stance Toward Beyoncé",
+    "text": "A.4 Variable 2: Stance Toward Beyoncé\nVariable name: stance_toward_beyonce\nConceptual definition: The overall evaluative position toward Beyoncé communicated by a comment.\nOperational definition: Examine the comment’s written language and emojis to determine whether it communicates a favorable, unfavorable, neutral, mixed, or unclear evaluation of Beyoncé. The evaluation must concern Beyoncé rather than an unrelated person or topic.\nLevel of measurement: Ordinal. Categories are arranged from negative to positive, without assuming equal distances between categories.\n\n\n\nCode\nMeaning\n\n\n\n\n1\nNegative\n\n\n2\nNeutral, mixed, or unclear\n\n\n3\nPositive\n\n\n\nIllustrative examples:\n\n“I hate you” = 1\n“Let’s ride” = 2\n“You are so beautiful” = 3\n\nEdge-case decision rules:\n\nComments containing criticism or unfavorable judgments directed toward Beyoncé receive code 1.\nCompliments, admiration, and favorable evaluations receive code 3.\nComments containing both praise and criticism receive code 2 unless one evaluation clearly dominates.\nReligious statements, political references, and ambiguous phrases receive code 2 when their evaluative position toward Beyoncé cannot be determined.\nEmojis may clarify the tone of written language but should not be interpreted beyond the available evidence.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Codebook</span>"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html#variable-3-defense-of-beyoncé",
+    "href": "appendix-codebook.html#variable-3-defense-of-beyoncé",
+    "title": "Appendix A — Codebook",
+    "section": "A.5 Variable 3: Defense of Beyoncé",
+    "text": "A.5 Variable 3: Defense of Beyoncé\nVariable name: defense_of_beyonce\nConceptual definition: An observable attempt to defend Beyoncé against criticism, accusations, or negative claims.\nOperational definition: Determine whether the commenter explicitly rejects criticism, challenges a negative claim, justifies Beyoncé’s actions, or discourages others from attacking her.\nLevel of measurement: Nominal. The categories distinguish the presence or absence of defensive behavior.\n\n\n\nCode\nMeaning\n\n\n\n\n0\nNo defense of Beyoncé\n\n\n1\nExplicit defense of Beyoncé\n\n\n\nIllustrative examples:\n\n“You look amazing” = 0\n“That criticism is false; she has the talent and awards to prove it” = 1\n\nEdge-case decision rules:\n\nGeneral compliments and declarations of admiration do not constitute defensive behavior.\nA positive stance is insufficient evidence of defense.\nComparisons between Beyoncé and other artists do not constitute defense unless they clearly respond to criticism.\nWhen defensive intent cannot be established from the comment’s language or relevant post context, assign code 0.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Codebook</span>"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html#variable-4-collective-fan-identity",
+    "href": "appendix-codebook.html#variable-4-collective-fan-identity",
+    "title": "Appendix A — Codebook",
+    "section": "A.6 Variable 4: Collective Fan Identity",
+    "text": "A.6 Variable 4: Collective Fan Identity\nVariable name: collective_fan_identity\nConceptual definition: The explicit identification of a commenter as an individual Beyoncé fan or as part of a shared Beyoncé fan community.\nOperational definition: Examine the comment for language directly identifying the commenter as a fan or referencing membership in a collective fan community, such as the BeyHive. Assign the strongest category clearly supported by the comment.\nLevel of measurement: Nominal. The categories distinguish different forms of expressed fan identity.\n\n\n\nCode\nMeaning\n\n\n\n\n0\nNo explicit fan identity\n\n\n1\nIndividual fan identity\n\n\n2\nCollective fan identity\n\n\n\nIllustrative examples:\n\n“I love Beyoncé” = 0\n“I’m a huge fan” = 1\n“The BeyHive has your back” = 2\n\nEdge-case decision rules:\n\nAdmiration and positive evaluations do not automatically establish fan identity.\nReferences such as “queen” and bee emojis are insufficient on their own to establish membership in the BeyHive.\nThe words “we” and “us” indicate collective fan identity only when their meaning clearly refers to Beyoncé’s fan community.\nWhen a group reference is ambiguous, assign code 0 and document the uncertainty.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Codebook</span>"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html#general-coding-and-documentation-rules",
+    "href": "appendix-codebook.html#general-coding-and-documentation-rules",
+    "title": "Appendix A — Codebook",
+    "section": "A.7 General Coding and Documentation Rules",
+    "text": "A.7 General Coding and Documentation Rules\nEach variable is coded independently. A comment may express a positive stance without demonstrating parasocial connection, defensive behavior, or explicit fan identity. Coding decisions must be based on observable language rather than assumptions about a commenter’s demographic characteristics, intentions, personal beliefs, or psychological state.\nThe coding sheet contains a unique id and separate columns for parasocial_expression, stance_toward_beyonce, defense_of_beyonce, and collective_fan_identity. A coder_notes column documents ambiguous cases and coding uncertainties.\nThe illustrative examples provided in this codebook explain the application of coding rules and should not be interpreted as additional research findings.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Codebook</span>"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html#codebook-development-and-refinement",
+    "href": "appendix-codebook.html#codebook-development-and-refinement",
+    "title": "Appendix A — Codebook",
+    "section": "A.8 Codebook Development and Refinement",
+    "text": "A.8 Codebook Development and Refinement\nThe initial qualitative review consisted of 30 comments selected from five Instagram posts. This review helped identify patterns of admiration, criticism, emotional expression, and fan support.\nA separate quantitative pilot consisting of 20 comments from two Instagram posts was then used to evaluate the application of the coding instrument. The pilot reinforced the importance of distinguishing general admiration from parasocial expression, positive evaluations from defensive behavior, and admiration from explicit fan identification. These distinctions were maintained when coding the final sample.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Codebook</span>"
+    ]
+  }
+]

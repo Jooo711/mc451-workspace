@@ -1,0 +1,67 @@
+# Introduction
+
+<!--
+WHAT GOES HERE (Introduction row, 30 points)
+
+Paste and revise from your Project Prospectus and your Topic Selection and Research Questions.
+
+- Your question, stated plainly in the first paragraph.
+- Why it is worth asking, with the studies that came before you cited.
+- Your theory, doing work: what it leads you to expect, and why.
+- Your research questions or hypotheses, each one numbered (RQ1, H1).
+- Promise only what your study can show.
+-->
+
+## The Question
+
+This study examines how expressions of parasocial connection relate to attitudes toward Beyoncé and fan identity in Instagram comments. Specifically, it investigates whether comments that express a perceived personal connection with Beyoncé differ from comments that do not have a connection. Through a content analysis of 150 comments collected from ten Instagram posts, this study explores how different forms of celebrity attachment and audience engagement appear in online communication.
+
+Social media has changed the way audiences interact with celebrities. Platforms such as Instagram allow public figures to share aspects of their personal and professional lives while providing audiences with opportunities to respond directly. These interactions can contribute to feelings of familiarity and perceived closeness, even when a personal relationship between the celebrity and the audience member does not exist. Other research has identified associations between celebrity social media use, self-disclosure, audience engagement, and the development of parasocial relationships (Chung & Cho, 2017; Kim & Song, 2016).
+
+Beyoncé provides an interesting case for examining these relationships because of her popularity and her recognizable fan community, known as the BeyHive. Her Instagram comment sections provide a space where users can express admiration, criticism, emotional attachment, and identification with other fans. However, expressing support for a celebrity does not necessarily indicate that someone perceives a personal relationship with that individual. Distinguishing general admiration from expressions of personal connection is therefore an important part of understanding online celebrity fandom.
+
+Much of the existing research on parasocial relationships relies on surveys and participants' self-reported experiences (Sheng et al., 2025). This study approaches the subject differently by examining naturally occurring public comments. Rather than asking participants how connected they feel to Beyoncé, the study analyzes how potential indicators of those connections appear in their language. Although this approach cannot determine commenters' actual psychological attachments or motivations, it can identify patterns in how parasocial connection, support, criticism, and fan identity are publicly expressed.
+
+## What Earlier Studies Found
+
+Previous research on parasocial relationships has examined how audiences develop emotional connections with media figures and how social media influences these connections. Sheng et al. (2025) distinguish parasocial interactions, which occur during individual encounters with media figures, from parasocial relationships, which develop over time and extend beyond individual media experiences. This distinction is important because a single interaction with a celebrity's content does not necessarily indicate an established emotional attachment.
+
+Social media has created additional opportunities for these relationships to develop. Kim and Song (2016) examined celebrity self-disclosure on social media and its relationship with audiences' perceptions of social presence and parasocial interaction. Similarly, Chung and Cho (2017) explored how interactions with celebrities through social media contribute to parasocial relationships and perceptions of trust. Together, these studies suggest that social media can make celebrities appear more accessible and personally relatable to their audiences.
+
+The frequency and nature of celebrity communication may also influence audience perceptions. Ledbetter and Redd (2016) examined the relationship between celebrity posting frequency, parasocial interaction, and perceived credibility. Their research provides additional insight into how celebrities' communication practices can influence the ways audiences perceive them. On platforms such as Instagram, repeated exposure to celebrity content creates opportunities for users to develop familiarity and express personal reactions through comments. Parasocial relationships have also been examined in connection with fan loyalty and commitment. Lacap et al. (2024) investigated parasocial relationships within the BTS fan community, examining connections between celebrity attachment, trust, and loyalty. Although BTS and Beyoncé represent different musical fandoms, this research provides a useful foundation for examining how perceived relationships with musicians may relate to supportive attitudes and participation in fan communities.
+
+Additional research has examined the characteristics that contribute to the development of parasocial relationships. Aw and Chuah (2021) found that characteristics such as attractiveness, prestige, and expertise were positively associated with parasocial relationships. Similarly, Kim and Kim (2020) identified connections between perceived friendship with celebrities and outcomes such as commitment, loyalty, and personal well-being. These findings suggest that engagement with celebrities can extend beyond entertainment and involve a sense of emotional connection.
+
+Instagram provides a particularly relevant environment for studying these relationships. Um (2022) found that social media interaction positively influenced parasocial relationships and that these relationships contributed to favorable attitudes toward Instagram. Furthermore, boyd (2026) argues that contemporary social media platforms have increasingly shifted toward the consumption of content produced by individuals whom users do not personally know. These perspectives help explain why Instagram is an appropriate setting for examining how audiences express perceived personal connections with celebrities.
+
+However, celebrity attachment does not always produce the same outcomes. Griffiths (2024) discusses both positive and negative aspects of celebrity worship, illustrating the complexity of emotional involvement with public figures. This distinction is relevant to the present study because admiration, emotional attachment, and defensive behavior are related concepts but should not automatically be treated as equivalent. A person may express appreciation for Beyoncé's music or appearance without suggesting that they share a personal connection with her.
+
+More recent research has also explored the relationship between parasocial attachment and broader social experiences. Ouvrein (2026) examined parasocial relationships in connection with loneliness, friendships, and social media engagement. Zhou and Gu (2026) investigated celebrity worship and anxiety, further demonstrating that celebrity attachment can be associated with different psychological and social experiences. Although the present study does not measure mental health or individual motivations, these studies highlight the importance of examining different forms of celebrity attachment separately. Despite the existing research on parasocial relationships, social media engagement, and celebrity loyalty, there remains room to investigate how these concepts appear in naturally occurring online communication. Sheng et al. (2025) identify surveys as a dominant research method within parasocial relationship scholarship, while approaches such as content analysis are less common. Surveys provide valuable information about participants' reported experiences, but content analysis offers an opportunity to examine the language audiences use when publicly interacting with celebrity content.
+
+The present study builds upon this literature by examining Instagram comments associated with Beyoncé. It focuses on four observable characteristics: parasocial expression, stance toward Beyoncé, defense of Beyoncé, and collective fan identity. The study examines whether expressions of personal connection appear alongside positive attitudes, defensive behavior, or identification with the BeyHive. Rather than measuring the psychological strength of parasocial relationships, this research contributes to the existing literature by examining how potential indicators of these relationships are expressed in public online communication.
+
+## The Theory
+
+This study is guided by parasocial relationship theory, which explains how individuals develop perceived personal relationships with media figures despite the largely one-sided nature of these connections. Through repeated exposure to a celebrity's content, audiences may develop feelings of familiarity, emotional closeness, and personal attachment. Social media can strengthen these perceptions by providing audiences with greater access to celebrities' personal lives and opportunities for direct engagement (Kim & Song, 2016; Chung & Cho, 2017).
+
+When individuals develop a perceived emotional connection with a celebrity, they may become more invested in that celebrity's success, reputation, and public image. In the context of Beyoncé's Instagram comment sections, parasocial relationship theory leads to the expectation that comments expressing personal attachment will be more likely to communicate positive attitudes toward Beyoncé. These expressions may also appear alongside attempts to defend her against criticism or demonstrate identification with her fan community.
+
+However, the theory does not suggest that every positive comment represents a parasocial relationship. Individuals can admire a celebrity's appearance, music, or accomplishments without experiencing a perceived personal connection. For this reason, the present study treats parasocial expression, stance, defensive behavior, and collective fan identity as separate variables.
+
+By applying parasocial relationship theory to public Instagram comments, this study examines whether observable patterns of audience communication align with theoretical expectations. The analysis focuses on expressed behavior rather than attempting to determine the actual emotional or psychological relationships that commenters have with Beyoncé.
+
+## Research Questions and Hypotheses
+
+Based on the existing literature and parasocial relationship theory, this study examines the following research questions and hypothesis:
+
+**RQ1:** How frequently do expressions of parasocial connection appear in comments under Beyoncé's Instagram posts?
+
+**RQ2:** What is the relationship between parasocial expression and explicit defense of Beyoncé in Instagram comments?
+
+**RQ3:** How frequently do commenters express individual or collective fan identity under Beyoncé's Instagram posts?
+
+**H1:** Comments containing parasocial expressions will be more likely to contain explicit defense of Beyoncé than comments without parasocial expressions.
+
+**Exploratory RQ4:** Is the presence of parasocial expression associated with the stance expressed toward Beyoncé in Instagram comments?
+
+The exploratory research question was introduced during the analysis because the defense variable contained no variation, preventing a statistical test of H1.

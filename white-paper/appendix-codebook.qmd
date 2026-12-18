@@ -1,0 +1,146 @@
+# Codebook
+
+
+# Appendix A: Codebook {.unnumbered}
+
+## Study Overview
+
+This codebook was developed to examine expressions of parasocial connection, admiration, criticism, defensive behavior, and fan identity in public Instagram comments beneath posts published by Beyoncé. The instrument focuses on observable language rather than attempting to determine the private emotions, intentions, or psychological attachments of individual commenters.
+
+## Unit of Analysis and Inclusion Rules
+
+The unit of analysis is one public, English-language, top-level comment beneath a selected post on Beyoncé's official Instagram account. Each eligible comment represents one row in the dataset and receives a unique identification number.
+
+Eligible comments must contain at least one readable word. Both written language and accompanying emojis are considered when coding. Replies to other comments, emoji-only comments, obvious advertisements, promotional spam, unreadable text, and non-English comments are excluded.
+
+Comments suspected of being automated are excluded only when observable evidence supports that determination. A comment is not excluded simply because it is short, enthusiastic, or repetitive. When it cannot be determined, the comment is retained if it otherwise meets the inclusion requirements.
+
+## Variable 1: Parasocial Expression
+
+**Variable name:** `parasocial_expression`
+
+**Conceptual definition:** An observable expression in which a commenter presents Beyoncé as personally familiar, emotionally close, or involved in an imagined personal relationship or interaction.
+
+**Operational definition:** Read the entire comment and determine whether its language communicates more than ordinary admiration. Identify expressions of personal familiarity, emotional closeness, or an imagined personal exchange involving Beyoncé.
+
+**Level of measurement:** Ordinal. The categories distinguish increasingly explicit forms of relational language but do not measure the actual psychological strength of a parasocial relationship.
+
+| Code | Meaning |
+|---|---|
+| 0 | No clear parasocial expression |
+| 1 | Personal closeness or familiarity |
+| 2 | Imagined personal relationship or interaction |
+
+**Illustrative examples:**
+
+- "This look is beautiful" = 0
+- "I feel like I've known you forever" = 1
+- "Mother, please shower us with your grace" = 2 when the wording communicates an imagined personal exchange.
+
+**Edge-case decision rules:**
+
+1. General praise and admiration are not automatically classified as parasocial expressions.
+2. Expressions such as "I love you," "queen," and "Mother" may represent conventional fan language rather than personal attachment.
+3. Directly addressing Beyoncé does not automatically establish a parasocial expression.
+4. When there is insufficient evidence of personal closeness or imagined interaction, assign code 0 and document the uncertainty.
+
+## Variable 2: Stance Toward Beyoncé
+
+**Variable name:** `stance_toward_beyonce`
+
+**Conceptual definition:** The overall evaluative position toward Beyoncé communicated by a comment.
+
+**Operational definition:** Examine the comment's written language and emojis to determine whether it communicates a favorable, unfavorable, neutral, mixed, or unclear evaluation of Beyoncé. The evaluation must concern Beyoncé rather than an unrelated person or topic.
+
+**Level of measurement:** Ordinal. Categories are arranged from negative to positive, without assuming equal distances between categories.
+
+| Code | Meaning |
+|---|---|
+| 1 | Negative |
+| 2 | Neutral, mixed, or unclear |
+| 3 | Positive |
+
+**Illustrative examples:**
+
+- "I hate you" = 1
+- "Let's ride" = 2
+- "You are so beautiful" = 3
+
+**Edge-case decision rules:**
+
+1. Comments containing criticism or unfavorable judgments directed toward Beyoncé receive code 1.
+2. Compliments, admiration, and favorable evaluations receive code 3.
+3. Comments containing both praise and criticism receive code 2 unless one evaluation clearly dominates.
+4. Religious statements, political references, and ambiguous phrases receive code 2 when their evaluative position toward Beyoncé cannot be determined.
+5. Emojis may clarify the tone of written language but should not be interpreted beyond the available evidence.
+
+## Variable 3: Defense of Beyoncé
+
+**Variable name:** `defense_of_beyonce`
+
+**Conceptual definition:** An observable attempt to defend Beyoncé against criticism, accusations, or negative claims.
+
+**Operational definition:** Determine whether the commenter explicitly rejects criticism, challenges a negative claim, justifies Beyoncé's actions, or discourages others from attacking her.
+
+**Level of measurement:** Nominal. The categories distinguish the presence or absence of defensive behavior.
+
+| Code | Meaning |
+|---|---|
+| 0 | No defense of Beyoncé |
+| 1 | Explicit defense of Beyoncé |
+
+**Illustrative examples:**
+
+- "You look amazing" = 0
+- "That criticism is false; she has the talent and awards to prove it" = 1
+
+**Edge-case decision rules:**
+
+1. General compliments and declarations of admiration do not constitute defensive behavior.
+2. A positive stance is insufficient evidence of defense.
+3. Comparisons between Beyoncé and other artists do not constitute defense unless they clearly respond to criticism.
+4. When defensive intent cannot be established from the comment's language or relevant post context, assign code 0.
+
+## Variable 4: Collective Fan Identity
+
+**Variable name:** `collective_fan_identity`
+
+**Conceptual definition:** The explicit identification of a commenter as an individual Beyoncé fan or as part of a shared Beyoncé fan community.
+
+**Operational definition:** Examine the comment for language directly identifying the commenter as a fan or referencing membership in a collective fan community, such as the BeyHive. Assign the strongest category clearly supported by the comment.
+
+**Level of measurement:** Nominal. The categories distinguish different forms of expressed fan identity.
+
+| Code | Meaning |
+|---|---|
+| 0 | No explicit fan identity |
+| 1 | Individual fan identity |
+| 2 | Collective fan identity |
+
+**Illustrative examples:**
+
+- "I love Beyoncé" = 0
+- "I'm a huge fan" = 1
+- "The BeyHive has your back" = 2
+
+**Edge-case decision rules:**
+
+1. Admiration and positive evaluations do not automatically establish fan identity.
+2. References such as "queen" and bee emojis are insufficient on their own to establish membership in the BeyHive.
+3. The words "we" and "us" indicate collective fan identity only when their meaning clearly refers to Beyoncé's fan community.
+4. When a group reference is ambiguous, assign code 0 and document the uncertainty.
+
+## General Coding and Documentation Rules
+
+Each variable is coded independently. A comment may express a positive stance without demonstrating parasocial connection, defensive behavior, or explicit fan identity. Coding decisions must be based on observable language rather than assumptions about a commenter's demographic characteristics, intentions, personal beliefs, or psychological state.
+
+The coding sheet contains a unique `id` and separate columns for `parasocial_expression`, `stance_toward_beyonce`, `defense_of_beyonce`, and `collective_fan_identity`. A `coder_notes` column documents ambiguous cases and coding uncertainties.
+
+The illustrative examples provided in this codebook explain the application of coding rules and should not be interpreted as additional research findings.
+
+## Codebook Development and Refinement
+
+The initial qualitative review consisted of 30 comments selected from five Instagram posts. This review helped identify patterns of admiration, criticism, emotional expression, and fan support.
+
+A separate quantitative pilot consisting of 20 comments from two Instagram posts was then used to evaluate the application of the coding instrument. The pilot reinforced the importance of distinguishing general admiration from parasocial expression, positive evaluations from defensive behavior, and admiration from explicit fan identification. These distinctions were maintained when coding the final sample.
+

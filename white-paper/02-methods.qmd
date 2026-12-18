@@ -1,0 +1,69 @@
+# Methods
+
+## Unit of Analysis
+
+This study used a content analysis approach to examine how Instagram users express parasocial connections, attitudes, defense, and fan identity toward Beyoncé. Content analysis was selected because it allows publicly available communication to be examined systematically without directly surveying or interviewing social media users.
+
+The unit of analysis was one individual top-level Instagram comment under a post published on Beyoncé's official Instagram account. Each comment was treated as a separate observation, regardless of its length or the number of times its author appeared in the sample. The study focused on observable expressions within comments rather than attempting to determine commenters' private feelings, personal characteristics, or actual relationship strength with Beyoncé.
+
+## Data Source
+
+The data were collected from publicly available comments on Beyoncé's official Instagram account. The population of interest consisted of English-language comments published under posts between October 2024 and November 2026. The posts included in the final sample were dated between February 5, 2025, and November 25, 2026.
+
+Instagram was selected because it provides a direct communication space where celebrities can share content and audience members can publicly respond. These interactions provide opportunities to observe expressions of admiration, perceived personal connection, criticism, and fan identity.
+
+The eligibility rules required comments to contain at least one word, be understandable in English, and appear as top-level comments. Replies to other comments, emoji-only comments, obvious advertisements, promotional spam, and clearly automated comments were excluded under the sampling protocol. Comments were not excluded simply because they were negative, brief, or unrelated to parasocial relationships. Usernames were not included in the analytical dataset.
+
+## Sample
+
+The final sample consisted of 150 comments collected from 10 Instagram posts, with 15 comments collected from each post. The original sampling plan proposed collecting 250 comments, with 25 comments per post. However, the sample size was reduced before final collection to make the project manageable within the available time. The number of posts remained unchanged to maintain variety across different posts.
+
+The comment selection procedure was based on collecting the first 15 eligible comments displayed by Instagram under each selected post. This approach was intended to reduce the possibility of intentionally selecting comments that supported the research expectations.
+
+Although the original sampling plan proposed selecting posts at fixed intervals throughout the population date range, the final posts were not evenly distributed across that period. Several posts were concentrated within particular months. Therefore, the final sample should be understood as a practical, platform-dependent sample rather than a strictly systematic or random sample.
+
+Some identical comments appeared under different posts and were submitted by the same Instagram profiles. These comments were retained because the unit of analysis was the individual comment rather than the individual commenter, and repetition alone was not considered sufficient evidence of automation. However, repeated participation introduces a limitation concerning the independence of observations.
+
+Instagram's comment-ranking system also influences which comments are displayed. Consequently, the sample cannot be assumed to represent all comments on Beyoncé's account or the entire BeyHive community.
+
+## The Codebook
+
+The codebook was developed following an initial qualitative examination of 30 comments across five Instagram posts. This preliminary examination helped identify recurring patterns of admiration, criticism, emotional connection, and fan-related language. A subsequent 20-comment pilot study helped clarify the coding rules and identify potentially ambiguous expressions.
+
+Four variables were included in the final codebook.
+
+**Parasocial expression** measured whether a comment contained language suggesting a perceived personal connection with Beyoncé. Comments were coded as 0 when no clear parasocial expression was present, 1 when personal closeness or familiarity was expressed, and 2 when an imagined personal relationship or interaction was expressed. General compliments and expressions of admiration were not automatically classified as parasocial.
+
+**Stance toward Beyoncé** measured the overall attitude expressed toward the artist. Comments were coded as 1 for negative attitudes, 2 for neutral, mixed, or unclear attitudes, and 3 for positive attitudes. The coding focused on attitudes toward Beyoncé rather than unrelated subjects mentioned in the comments.
+
+**Defense of Beyoncé** measured whether a comment explicitly defended Beyoncé against criticism or negative claims. Comments were coded as 0 when defense was absent and 1 when explicit defense was present. General support, praise, and admiration were not sufficient to qualify as defensive behavior.
+
+**Collective fan identity** measured whether commenters explicitly identified themselves as fans or members of a fan community. Comments were coded as 0 when no explicit fan identity was present, 1 when individual fan identity was expressed, and 2 when collective fan identity was expressed. References to the BeyHive or language indicating membership in a shared fan community qualified when the intended meaning was clear.
+
+Each variable was coded independently to avoid assuming that the presence of one characteristic automatically indicated the presence of another. The full codebook is in Appendix A.
+
+## Cases That Did Not Fit
+
+Some comments were difficult to classify because Instagram users frequently communicate through slang, sarcasm, emojis, exaggerated language, and short expressions. Conservative coding rules were applied to reduce the possibility of assigning meanings that were not clearly supported by the comment itself.
+
+For example, terms such as "queen" and "goddess" were not automatically treated as parasocial expressions because they could simply communicate admiration. Similarly, supportive comments were not classified as defensive unless they explicitly responded to criticism or negative claims.
+
+When the target or meaning of a comment was unclear, the neutral, mixed, or unclear stance category was available. When evidence of parasocial expression, defense, or fan identity was insufficient, the corresponding absence category was used. Coding notes were included to document ambiguous interpretations where appropriate.
+
+## Preparing the Data
+
+The final 150 comments were compiled into a document and organized according to their associated Instagram posts. Each comment was assigned a unique identification number.
+
+The analytical dataset was imported into R using the tidyverse package. Data validation confirmed that the dataset contained 150 observations, 150 unique comment identification numbers, and 15 comments associated with each of the 10 posts. No missing values were identified in the four coded variables.
+
+Frequencies and percentages were calculated for each variable. Parasocial expression was also converted into a binary variable indicating whether any parasocial expression was present. Stance codes were assigned readable category labels for statistical analysis and visualization.
+
+Because the defense variable contained no variation, an exploratory analysis was conducted using Fisher's exact test to examine the association between parasocial expression and stance toward Beyoncé. Cramér's V was calculated to measure the strength of the association. Tables and figures were generated using R and incorporated into the reproducible Quarto document.
+
+## Reliability
+
+Before the final sample was collected, a pilot study was conducted using 20 comments from two Instagram posts dated November 25 and November 22, 2025. Ten eligible comments were collected from each post. The initial coding pass took approximately 15 minutes.
+
+To assess coding stability, the first 10 comments were recoded. Each comment contained four coded variables, resulting in 40 individual coding comparisons. All 40 decisions matched between the two recorded coding passes, producing an observed percent agreement of 100%.
+
+A single-coder limitation was present because only one human researcher participated in the coding process. Additionally, all recoded comments came from one post, and several coding categories were uncommon or absent in the pilot.

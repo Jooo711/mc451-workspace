@@ -1,0 +1,87 @@
+
+# Discussion
+
+```{r}
+#| label: discussion-setup
+#| include: false
+
+library(tidyverse)
+
+beyonce <- read_csv(
+  "data/beyonce_final_coded.csv",
+  show_col_types = FALSE
+)
+
+n <- nrow(beyonce)
+
+positive_pct <- mean(
+  beyonce$stance_toward_beyonce == 3
+) * 100
+
+parasocial_pct <- mean(
+  beyonce$parasocial_expression > 0
+) * 100
+
+fan_count <- sum(
+  beyonce$collective_fan_identity == 2
+)
+
+stance_table <- table(
+  beyonce$parasocial_expression > 0,
+  beyonce$stance_toward_beyonce
+)
+
+stance_props <- prop.table(stance_table, 1) * 100
+
+fisher_result <- fisher.test(stance_table)
+
+chi <- suppressWarnings(
+  chisq.test(stance_table, correct = FALSE)
+)
+
+cramers_v <- sqrt(
+  as.numeric(chi$statistic) /
+    (sum(stance_table) *
+       min(dim(stance_table) - 1))
+)
+```
+
+## Answering the Question
+
+The findings of this study indicate that parasocial expressions are present within Beyoncé's Instagram comment sections, but the study did not establish a statistically significant association between parasocial expression and stance toward Beyoncé. The absence of defensive behavior and the rarity of collective fan identity also limited the examination of these relationships. Although most comments expressed positive attitudes toward Beyoncé, relatively few contained language suggesting a perceived personal relationship with her.
+
+Parasocial relationship theory led to the expectation that individuals expressing personal attachment to Beyoncé would demonstrate greater emotional investment in her public image and would therefore be more likely to defend her against criticism. However, none of the `r n` comments analyzed contained explicit defensive behavior as defined by the study's codebook. As a result, the original hypothesis could not be statistically tested. This finding neither confirms nor contradicts the theoretical prediction regarding defense, but demonstrates that defensive behavior was not identifiable within the selected sample.
+
+The exploratory analysis of parasocial expression and stance revealed that `r round(stance_props["TRUE", "3"], 1)`% of comments containing parasocial expressions were positive, compared with `r round(stance_props["FALSE", "3"], 1)`% of comments without parasocial expressions. Although this difference aligns with the theoretical expectation that perceived personal attachment may be associated with more favorable attitudes, the relationship was not statistically significant.
+
+Another important finding was the distinction between general admiration and parasocial expression. While `r round(positive_pct, 1)`% of the comments expressed positive attitudes toward Beyoncé, only `r round(parasocial_pct, 1)`% contained identifiable parasocial expressions. This suggests that positive engagement with celebrity content should not automatically be interpreted as evidence of a perceived personal relationship.
+
+Collective fan identity was also uncommon within the sample, appearing in only `r fan_count` comments. Although Beyoncé is associated with a recognizable fan community, explicit identification with that community was rarely expressed in the comments analyzed. This does not establish that the commenters lacked a sense of belonging to the BeyHive; rather, such identification was rarely expressed explicitly.
+
+Overall, the descriptive findings partially align with the expectations established by parasocial relationship theory, but the statistical evidence was insufficient to confirm the proposed relationships. The findings suggest that admiration, perceived personal connection, defensive behavior, and collective fan identity should be examined separately rather than treated as interchangeable indicators of celebrity attachment.
+
+## Significance and Size
+
+The exploratory Fisher's exact test examining the relationship between parasocial expression and stance toward Beyoncé produced a p-value of `r sprintf("%.4f", fisher_result$p.value)`. Because this value exceeds the conventional significance threshold of 0.05, the relationship was not statistically significant. Therefore, the study does not provide sufficient statistical evidence to conclude that parasocial expression is associated with stance toward Beyoncé. However, this does not establish that no relationship exists.
+
+The strength of the association was measured using Cramér's V, which produced a value of `r sprintf("%.3f", cramers_v)`, indicating a small association. In practical terms, although comments containing parasocial expressions were somewhat more likely to express positive attitudes toward Beyoncé, the overall association between the two variables was weak.
+
+The distinction between statistical significance and effect size is important when interpreting these findings. The observed association was both statistically nonsignificant and small in magnitude. Although the descriptive results were consistent with the theoretical expectation that personal attachment may be associated with favorable attitudes, the evidence was not strong enough to draw a definitive conclusion.
+
+Additionally, the original hypothesis concerning defensive behavior could not be evaluated statistically because no comments contained explicit defense of Beyoncé. Consequently, neither statistical significance nor effect size could be determined for that relationship. Future research using a larger and more diverse sample of comments may provide additional opportunities to examine these relationships.
+
+## Limits
+
+Several limitations should be considered when interpreting the findings of this study. First, the study involved one human researcher for the final sample. Although the pilot stability assessment resulted in 100% observed agreement across the ten recoded comments, this assessment involved a small subset of comments and an immediate second coding pass. The agreement figure does not establish long-term coding stability or independent intercoder reliability across the final sample.
+
+The absence of an independent second coder limits confidence in the consistency of the coding decisions. A second coder would have allowed the study to assess intercoder reliability and identify potential differences in interpretation. The measurement of parasocial expression is particularly vulnerable to subjective judgment because distinguishing general admiration from perceived personal attachment can be difficult. Commenters may use affectionate language, humor, exaggeration, or familiar expressions without necessarily suggesting a personal relationship with Beyoncé. Disagreements in this variable could have affected both the reported frequency of parasocial expressions and the observed association between parasocial expression and stance.
+
+The absence of defensive behavior is another finding that should be interpreted cautiously. Although no comments met the operational definition of defense, another coder may have interpreted certain statements differently. Independent coding would have provided greater confidence in the distinction between general support and explicit defense against criticism.
+
+Another limitation concerns the sample size and scope of the study. The analysis included `r n` comments from ten Instagram posts, representing only a small portion of the broader online conversation surrounding Beyoncé. The findings cannot be generalized to the entire BeyHive, all Beyoncé fans, or audiences on other social media platforms. Different posts, particularly those involving controversy or public criticism, may produce different patterns of audience engagement.
+
+The sampling procedure was also influenced by Instagram's comment-ranking system. Because the platform does not display every comment in an entirely random order, the selected comments may not accurately reflect the complete population of comments. Additionally, some individuals contributed repeated comments across multiple posts. Although these comments were retained as separate observations, repeated participation and the grouping of comments within posts may violate the assumption of independent observations. Consequently, the statistical findings should be interpreted cautiously.
+
+Finally, content analysis is limited to observable communication. The study cannot determine commenters' actual emotional attachments, personal motivations, demographic characteristics, or frequency of exposure to Beyoncé's content. The absence of parasocial language in a comment does not necessarily indicate the absence of a parasocial relationship.
+
+Future research could address these limitations by incorporating multiple independent coders, expanding the sample across additional posts and social media platforms, and examining interactions within comment reply threads. These approaches could provide a more comprehensive understanding of how parasocial relationships relate to online celebrity fandom and defensive behavior.

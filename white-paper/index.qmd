@@ -1,0 +1,50 @@
+
+# Abstract {.unnumbered}
+
+```{r}
+#| label: abstract-setup
+#| include: false
+
+library(tidyverse)
+
+beyonce <- read_csv(
+  "data/beyonce_final_coded.csv",
+  show_col_types = FALSE
+)
+
+n <- nrow(beyonce)
+
+positive_pct <- mean(
+  beyonce$stance_toward_beyonce == 3
+) * 100
+
+parasocial_pct <- mean(
+  beyonce$parasocial_expression > 0
+) * 100
+
+fan_pct <- mean(
+  beyonce$collective_fan_identity == 2
+) * 100
+
+stance_table <- table(
+  beyonce$parasocial_expression > 0,
+  beyonce$stance_toward_beyonce
+)
+
+fisher_result <- fisher.test(stance_table)
+
+chi <- suppressWarnings(
+  chisq.test(stance_table, correct = FALSE)
+)
+
+cramers_v <- sqrt(
+  as.numeric(chi$statistic) /
+    (sum(stance_table) *
+       min(dim(stance_table) - 1))
+)
+```
+
+This study examines how expressions of parasocial connection relate to attitudes toward Beyoncé, defensive behavior, and collective fan identity within Instagram comments. Guided by parasocial relationship theory, the study investigates whether expressions of perceived personal attachment are associated with supportive forms of online engagement. A quantitative content analysis was conducted on `r n` comments collected from ten of Beyoncé's Instagram posts. Each comment was classified according to parasocial expression, stance toward Beyoncé, defensive behavior, and collective fan identity. The results revealed that `r round(positive_pct, 1)`% of comments expressed positive attitudes toward Beyoncé, while `r round(parasocial_pct, 1)`% contained parasocial expressions and `r round(fan_pct, 1)`% expressed collective fan identity. No comments contained explicit defensive behavior, preventing a statistical test of the original hypothesis. An exploratory Fisher's exact test revealed no statistically significant association between parasocial expression and stance toward Beyoncé (p = `r sprintf("%.4f", fisher_result$p.value)`), with a small effect size (Cramér's V = `r sprintf("%.3f", cramers_v)`). These findings suggest that general admiration and expressions of parasocial connection represent distinct forms of online celebrity engagement. The study contributes to parasocial relationship research by examining naturally occurring social media communication while acknowledging the limitations of interpreting personal attachment through public comments.
+
+References follow APA 7th edition.
+
